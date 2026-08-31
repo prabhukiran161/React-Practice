@@ -1,0 +1,16 @@
+import { useParams } from "react-router-dom";
+import { PracticeCard } from "../components/PracticeCard";
+import { PRACTICES } from "../data/practices";
+
+export const Practice = () => {
+  const { dayId } = useParams();
+  const practice = PRACTICES.find((practice) => practice.id === dayId);
+  if (!practice) {
+    return <h1>Practice not found</h1>;
+  }
+  return (
+    <div>
+      <PracticeCard practice={practice} />
+    </div>
+  );
+};
