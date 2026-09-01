@@ -15,7 +15,7 @@ export const PracticeCard = (practice: Practice) => {
         {practice.topics.map((topic) => (
           <span
             key={topic}
-            className="rounded-full bg-gray-400 px-2.5 py-1 text-[12px] font-medium"
+            className="rounded-full bg-gray-200 border border-gray-400 px-2.5 py-1 text-[12px] font-medium"
           >
             {topic}
           </span>

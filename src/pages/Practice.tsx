@@ -8,9 +8,11 @@ export const Practice = () => {
   if (!practice) {
     return <h1>Practice not found</h1>;
   }
+  const Component = practice.component;
   return (
     <div className="w-7xl mx-auto pt-10">
       <PracticeCard {...practice} />
+      {Component && <Component />}
     </div>
   );
 };

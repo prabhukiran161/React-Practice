@@ -1,8 +1,12 @@
+import { ComponentType } from "react";
+import { Datafetching } from "../practice/day-02-data-fetching/Datafetching";
+
 export interface Practice {
   id: string;
   title: string;
   description: string;
   topics: string[];
+  component?: ComponentType;
 }
 
 export const PRACTICES: Practice[] = [
@@ -22,5 +26,26 @@ export const PRACTICES: Practice[] = [
       "Flexbox layout",
       "Dynamic practice pages",
     ],
+  },
+  {
+    id: "2",
+    title: "TypeScript Migration, UI Updates & Data Fetching",
+    description:
+      "Migrated the React project from JavaScript to TypeScript, made small UI improvements, and practiced fetching and displaying data from an external API.",
+    topics: [
+      "JavaScript to TypeScript migration",
+      "TypeScript configuration (tsconfig.json)",
+      "Type definitions and interfaces",
+      "React TypeScript props",
+      "Tailwind CSS UI updates",
+      "API data fetching",
+      "fetch API",
+      "useEffect",
+      "useState",
+      "Loading state",
+      "Error state",
+      "Rendering fetched data",
+    ],
+    component: Datafetching,
   },
 ];
