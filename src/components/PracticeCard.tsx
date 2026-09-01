@@ -1,4 +1,5 @@
-export const PracticeCard = ({ practice }) => {
+import { Practice } from "../data/practices";
+export const PracticeCard = (practice: Practice) => {
   return (
     <div>
       <h1>
@@ -7,7 +8,7 @@ export const PracticeCard = ({ practice }) => {
       <p>{practice.description}</p>
       <h2>Topics Practiced:</h2>
       <ul>
-        {practice.topics.map((topic) => (
+        {practice.topics.map((topic: string) => (
           <li key={topic}>{topic}</li>
         ))}
       </ul>

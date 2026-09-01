@@ -1,4 +1,11 @@
-export const PRACTICES = [
+export interface Practice {
+  id: string;
+  title: string;
+  description: string;
+  topics: string[];
+}
+
+export const PRACTICES: Practice[] = [
   {
     id: "1",
     title: "React Project Setup, Routing & Layout",

@@ -10,7 +10,7 @@ export const Practice = () => {
   }
   return (
     <div>
-      <PracticeCard practice={practice} />
+      <PracticeCard {...practice} />
     </div>
   );
 };
