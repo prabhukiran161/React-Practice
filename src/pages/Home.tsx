@@ -1,3 +1,9 @@
+import { DayCard } from "../components/DayCard";
+import { PRACTICES } from "../data/practices";
+
 export const Home = () => {
-  return <div className="text-center">Home</div>;
+  
+  return <div className="w-7xl mx-auto py-10">
+    {PRACTICES.map((practice) => ( <DayCard {...practice}/> ))}
+  </div>;
 };

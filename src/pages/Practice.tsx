@@ -9,7 +9,7 @@ export const Practice = () => {
     return <h1>Practice not found</h1>;
   }
   return (
-    <div>
+    <div className="w-7xl mx-auto pt-10">
       <PracticeCard {...practice} />
     </div>
   );
