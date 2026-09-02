@@ -1,5 +1,6 @@
 import { ComponentType } from "react";
-import { Datafetching } from "../practice/day-02-data-fetching/Datafetching";
+import { Datafetching } from "../practice/day-02/DataFetching";
+import { NativeFetch } from "../practice/day-03/NativeFetch";
 
 export interface Practice {
   id: string;
@@ -47,5 +48,20 @@ export const PRACTICES: Practice[] = [
       "Rendering fetched data",
     ],
     component: Datafetching,
+  },
+  {
+    id: "3",
+    title: "POST Fetch & Authentication",
+    description:
+      "Practice making POST requests with the Fetch API, implementing a login flow with cookies, and sharing authenticated user data using React Context.",
+    topics: [
+      "Fetch API - POST",
+      "Login Flow",
+      "Cookie-Based Authentication",
+      "React Context",
+      "User Context",
+      "TypeScript Interfaces",
+    ],
+    component: NativeFetch,
   },
 ];
