@@ -1,6 +1,7 @@
 import { ComponentType } from "react";
 import { Datafetching } from "../practice/day-02/DataFetching";
 import { NativeFetch } from "../practice/day-03/NativeFetch";
+import { FetchPractice } from "../practice/day-04/FetchPractice";
 
 export interface Practice {
   id: string;
@@ -63,5 +64,26 @@ export const PRACTICES: Practice[] = [
       "TypeScript Interfaces",
     ],
     component: NativeFetch,
+  },
+  {
+    id: "4",
+    title: "Native Fetch API & CRUD Operations",
+    description:
+      "Practiced making native Fetch API requests in React with TypeScript. Practiced handling requests using both async/await with try/catch/finally and Promise chaining with then/catch/finally.",
+    topics: [
+      "Native Fetch API",
+      "HTTP headers",
+      "Content-Type",
+      "Accept",
+      "Request body",
+      "async/await",
+      "Promise chaining",
+      "Error handling",
+      "Loading state",
+      "Empty state",
+      "Success state",
+      "TypeScript interfaces",
+    ],
+    component: FetchPractice,
   },
 ];
